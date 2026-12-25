@@ -19,7 +19,7 @@ RUN cd /tmp && \
   find build -type f \( -name "libllama.so" -o -name "libggml.so" -o -name "libggml-base.so" -o -name "libggml-cpu.so" \) -exec cp {} /usr/local/lib/llama/ \;
 
 # Use the SearXNG image as the base for final image
-FROM searxng/searxng:2026.12.23-83df62b08
+FROM searxng/searxng:2026.12.25-9d6818d9a
 
 # Set the default port to 7860 if not provided
 ENV PORT=7860
